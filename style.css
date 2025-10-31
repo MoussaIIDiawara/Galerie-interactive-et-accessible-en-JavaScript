@@ -1,0 +1,80 @@
+/* STYLE DE LA PAGE */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f5f5f5;
+  text-align: center;
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  background-color: #333;
+  color: white;
+  padding: 20px;
+}
+
+h1 {
+  margin-bottom: 10px;
+}
+
+#image {
+  width: 400px;
+  height: 300px;
+  margin: 20px auto;
+  border: 3px solid #333;
+  background-color: #777;
+  color: white;
+  font-size: 18px;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-size: cover;
+  background-position: center;
+  border-radius: 10px;
+}
+
+/* GALERIE */
+.gallery {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px;
+  padding: 20px;
+}
+
+figure {
+  margin: 0;
+  text-align: center;
+}
+
+figure img {
+  width: 150px;
+  height: 100px;
+  border-radius: 8px;
+  border: 3px solid transparent;
+  transition: transform 0.3s, border-color 0.3s;
+  cursor: pointer;
+}
+
+/* Effet survol et focus */
+figure img:hover,
+figure img:focus {
+  transform: scale(1.05);
+  border-color: #ff6600;
+  outline: none;
+}
+
+/* Légende */
+figcaption {
+  margin-top: 8px;
+  font-size: 0.9em;
+  color: #333;
+}
+
+footer {
+  background-color: #333;
+  color: white;
+  padding: 10px;
+  margin-top: 30px;
+}

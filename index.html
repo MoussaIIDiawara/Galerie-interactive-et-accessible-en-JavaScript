@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Galerie interactive et accessible</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body onload="initGallery()">
+
+  <header>
+    <h1>Ma Galerie Interactive et Accessible</h1>
+    <p>Utilisez la souris ou le clavier (TAB + Entrée) pour interagir avec les images.</p>
+  </header>
+
+  <main>
+    <div id="image">Survolez ou sélectionnez une image pour l'afficher ici</div>
+
+    <div class="gallery">
+
+      <figure>
+        <img src="https://images.pexels.com/photos/414171/pexels-photo-414171.jpeg" 
+             alt="Paysage de montagne avec un lac" 
+             onmouseover="upDate(this)" 
+             onmouseout="unDo()">
+        <figcaption>Paysage de montagne</figcaption>
+      </figure>
+
+      <figure>
+        <img src="https://images.pexels.com/photos/34950/pexels-photo.jpg" 
+             alt="Forêt verdoyante en plein été" 
+             onmouseover="upDate(this)" 
+             onmouseout="unDo()">
+        <figcaption>Forêt verdoyante</figcaption>
+      </figure>
+
+      <figure>
+        <img src="https://images.pexels.com/photos/355423/pexels-photo-355423.jpeg" 
+             alt="Coucher de soleil sur la mer" 
+             onmouseover="upDate(this)" 
+             onmouseout="unDo()">
+        <figcaption>Coucher de soleil</figcaption>
+      </figure>
+
+      <figure>
+        <img src="https://images.pexels.com/photos/2014422/pexels-photo-2014422.jpeg" 
+             alt="Désert avec des dunes dorées" 
+             onmouseover="upDate(this)" 
+             onmouseout="unDo()">
+        <figcaption>Désert doré</figcaption>
+      </figure>
+
+      <figure>
+        <img src="https://images.pexels.com/photos/3225517/pexels-photo-3225517.jpeg" 
+             alt="Ville moderne illuminée la nuit" 
+             onmouseover="upDate(this)" 
+             onmouseout="unDo()">
+        <figcaption>Ville de nuit</figcaption>
+      </figure>
+
+      <figure>
+        <img src="https://images.pexels.com/photos/33109/fall-autumn-red-season.jpg" 
+             alt="Feuilles d’automne rouges et dorées" 
+             onmouseover="upDate(this)" 
+             onmouseout="unDo()">
+        <figcaption>Feuilles d’automne</figcaption>
+      </figure>
+
+    </div>
+  </main>
+
+  <footer>
+    <p>© 2025 - Galerie créée par Moussa Diawara</p>
+  </footer>
+
+</body>
+</html>
